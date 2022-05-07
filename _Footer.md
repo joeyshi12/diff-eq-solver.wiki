@@ -1,2 +1,1 @@
-Developed by Joey Shi
-https://joeyshi.com/
+Developed by [Joey Shi](https://joeyshi.com/)
