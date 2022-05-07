@@ -10,7 +10,7 @@ setup.cfg
 
 - pyproject.toml: defines required setuptool, wheel version for pip
     - e.g., https://github.com/joeyshi12/diff-eq-solver/blob/master/pyproject.toml
-- setup.cfg: defines how to build the package including entry scripts (<script-path>:<func-name>), packages directory (src), packages, other metadata.
+- setup.cfg: defines how to build the package including entry scripts (\<script-path\>:\<func-name\>), packages directory (src), packages, other metadata.
     - e.g., https://github.com/joeyshi12/diff-eq-solver/blob/master/setup.cfg
     - you can alternatively use a `setup.py` file instead
 
