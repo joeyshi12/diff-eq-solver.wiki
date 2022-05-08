@@ -4,7 +4,7 @@ Second order differential equation problems can be written as the following init
 * `x0 = x(0)` [initial value]
 * `y0 = x'(0)` [initial derivative]
 
-Let `x[i] = x(i * dt)` and `y[i] = y(i * dt)` for `i = 0` to `i = N - 1`, where `dt = T / (N - 1)`. As with the [first order ode problem](#first-order-differential-equation-solving-algorithm), for `dt` small enough, we can use the forward difference approximation to obtain
+Let `x[i] = x(i * dt)` and `y[i] = y(i * dt)` for `i = 0` to `i = N - 1`, where `dt = T / (N - 1)`. As with the [first order ode problem](https://github.com/joeyshi12/diff-eq-solver/wiki/One-dimensional-Heat-Equation-Solving-Algorithm), for `dt` small enough, we can use the forward difference approximation to obtain
 ```
 y(t) = y(t - dt) + f(t - dt, x(t - dt), y(t - dt)) * dt
 ```
