@@ -31,4 +31,4 @@ for i in range(1, N):
   x[i] = x[i - 1] + y[i - 1] * dt
   y[i] = y[i - 1] + f((i - 1) * dt, x[i - 1], y[i - 1]) * dt
 ```
-[[full code implementation](https://github.com/joeyshi12/diff-eq-solver/blob/master/src/diffeq_solver_tk/services/second_order_ode_service.py)]
+[[full code implementation](https://github.com/joeyshi12/diff-eq-solver/blob/main/src/diffeq_solver_tk/finite_difference.py)]
